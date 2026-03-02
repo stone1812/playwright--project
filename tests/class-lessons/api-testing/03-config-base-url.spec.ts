@@ -6,6 +6,7 @@ test.describe("API testing", async () => {
 
     expect(response.status()).toBe(200);
     const body = await response.json();
+    console.log(body);
 
     expect(body.success).toBe(true);
     expect(body.todos).toBeInstanceOf(Object);
