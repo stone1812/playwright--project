@@ -1,0 +1,4 @@
+name,url,expected
+Registration page,https://material.playwrightvn.com/01-xpath-register-page.html,User Registration
+Product page,https://material.playwrightvn.com/02-xpath-product-page.html,Simple E-commerce
+Todo list page,https://material.playwrightvn.com/03-xpath-todo-list.html,To-Do List

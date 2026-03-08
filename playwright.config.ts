@@ -8,7 +8,8 @@ import dotenv from 'dotenv';
 import path from 'path';
 dotenv.config({ path: path.resolve(__dirname, '.env') });
 
-console.log(process.env.MY_NAME)
+console.log(process.env.ENV);
+console.log(process.env.CLASS);
 
 /**
  * See https://playwright.dev/docs/test-configuration.
@@ -33,6 +34,7 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
     baseURL: "https://material.playwrightvn.com/api/todo-app/v1/",
+    headless: false,
   },
 
   /* Configure projects for major browsers */
