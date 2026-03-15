@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { getConfig } from '@utils/config';
 
-test.describe("Simple test cases driven", async () => {
+test.describe("Login success test suite", async () => { // Suite -> chứa test case cùng behaviour
     test("Test 1: Test page User registration", async ({ page }) => {
         const testDataJson = getConfig('01-test-data')
         const username = testDataJson.user;

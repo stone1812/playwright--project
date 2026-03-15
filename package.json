@@ -14,6 +14,7 @@
   },
   "dependencies": {
     "fs": "^0.0.1-security",
+    "lodash.merge": "^4.6.2",
     "path": "^0.12.7"
   }
 }

@@ -1,0 +1,46 @@
+{
+    "common": {
+        "suite_config": {
+            "password": "strong@passw0rd",
+            "normal_user": "phong@gmail.com"
+        },
+        "case_config": {
+            "CASE_001": {
+                "cart": "Book 02"
+            },
+            "CASE_002": {
+                "cart": "Book 20"
+            }
+        }
+    },
+    "by_env": {
+        "dev": {
+            "suite_config": {
+                "admin_user": "admin-dev@gmail.com"
+            },
+            "case_config": {
+                "CASE_001": {
+                    "cart": "Book 01",
+                    "price": 100.2,
+                    "is_physical": true
+                },
+                "CASE_002": {
+                    "cart": "Book 10"
+                }
+            }
+        },
+        "production": {
+            "suite_config": {
+                "admin_user": "admin-prod-FKDFHGKRJ@gmail.com"
+            },
+            "case_config": {
+                "CASE_001": {
+                    "cart": "Book 03"
+                },
+                "CASE_002": {
+                    "cart": "Book 30"
+                }
+            }
+        }
+    }
+}

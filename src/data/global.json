@@ -1,0 +1,19 @@
+{
+    "common": {
+        "suite_config": {
+            "admin_user": "phong@gmail.com"
+        }
+    },
+    "by_env": {
+        "dev": {
+            "suite_config": {
+                "base_url": "https://e-commerce-dev.betterbytesvn.com"
+            }
+        },
+        "production": {
+            "suite_config": {
+                "base_url": "https://e-commerce.betterbytesvn.com"
+            }
+        }
+    }
+}

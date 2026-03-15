@@ -1,0 +1,1 @@
+export type MyAccountMenu = "dashboard" | "download" | "order"

@@ -1,3 +1,4 @@
+import { MyAccountPage } from '@pages/04-answer/my-account.page';
 import { test, expect } from '@playwright/test';
 import { getConfig } from '@utils/config-2';
 
@@ -18,5 +19,12 @@ test.describe("Simple test cases driven", async () => {
         await page.goto("https://material.playwrightvn.com/01-xpath-register-page.html");
         await page.getByLabel("Username").fill(username);
         console.log("hihi");
+
+        const myAccountPage = new MyAccountPage(page);
+        myAccountPage.click("dashboard")
+    });
+
+    test("Test 3: Test page User registration", async ({ page }) => {
+        
     });
 });

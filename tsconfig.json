@@ -9,6 +9,7 @@
       "@data/*": ["src/data/*"],
       "@fixtures/*": ["src/fixtures/*"],
       "@pages/*": ["src/pages/*"],
+      "@types/*": ["src/types/*"],
       "@utils/*": ["src/utils/*"]
     }
   }
