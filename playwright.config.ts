@@ -26,7 +26,7 @@ export default defineConfig({
   workers: 1,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
-    ['./src/utils/my-custom-reporter.ts', { webhookUrl: 'https://discord.com/api/webhooks/1447743981730402425/AzcENB8C-gN69gdX3aynt9uqJHYcgWs0H1ds7Q0GKtWvvHr0Lu_RIYDiT0953F87kBrL'}]
+    ['html']
   ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
