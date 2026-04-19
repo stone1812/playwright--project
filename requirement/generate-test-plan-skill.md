@@ -1,0 +1,1 @@
+- Đọc file references/test-plan.md để hiểu về cách hoạt động của skill này, và giúp tôi tạo 1 skill tương ứng "test-plan-generator" bằng tiếng việt
